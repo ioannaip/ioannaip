@@ -12,26 +12,18 @@ Java · C · Python · Data Structures · Algorithms · Object-Oriented Programm
 ---
 ## 📂 Projects
 
-🔒 **Balanced Ternary Calculator** — Java
-REPL-based calculator supporting arithmetic in balanced ternary number system
+🔒 **Balanced Ternary Calculator** — Java · REPL-based calculator supporting arithmetic in balanced ternary number system
 
-🔒 **Autocomplete System** — Java
-Compressed Trie with Robin Hood Hashing, with experimental memory analysis comparing Standard vs Compressed Trie *(group project)*
+🔒 **Autocomplete System** — Java · Compressed Trie with Robin Hood Hashing, with experimental memory analysis comparing Standard vs Compressed Trie *(group project)*
 
-🔒 **DNA Pattern Matching** — C
-Implemented Brute Force and Karp-Rabin algorithms for DNA sequence search
+🔒 **DNA Pattern Matching** — C · Implemented Brute Force and Karp-Rabin algorithms for DNA sequence search
 
-🔒 **Unbeatable Hangman** — C
-"Evil" Hangman where the computer dynamically selects word families using hashtables and linked lists
+🔒 **Unbeatable Hangman** — C · "Evil" Hangman where the computer dynamically selects word families using hashtables and linked lists
 
-🔒 **Board Game** — Java
-Tic-Tac-Toe variant with Human vs Human, Human vs Computer and Computer vs Computer modes, including a graphical interface
+🔒 **Board Game** — Java · Tic-Tac-Toe variant with Human vs Human, Human vs Computer and Computer vs Computer modes, including a graphical interface
 
-🔒 **Angel vs Demon Game** — Java
-Strategic board game where Angel tries to escape while Demons block it, with Human and AI players using OOP and inheritance *(group project)*
+🔒 **Angel vs Demon Game** — Java · Strategic board game where Angel tries to escape while Demons block it, with Human and AI players using OOP and inheritance *(group project)*
 
-🔒 **Civilization Game Simulation** — Java
-Strategy game simulation with multiple unit types, tile-based map, city building and combat system using OOP and inheritance
+🔒 **Civilization Game Simulation** — Java · Strategy game simulation with multiple unit types, tile-based map, city building and combat system using OOP and inheritance
 
-🔒 **Graph Colouring Using MaxSat** — Python
-Solving graph colouring problems using MaxSat
+🔒 **Graph Colouring Using MaxSat** — Python · Solving graph colouring problems using MaxSat
