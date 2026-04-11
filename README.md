@@ -4,7 +4,7 @@
 
 🌱 Currently learning Python | Interested in exploring where technology meets creativity
 
-📫 Reach me at: ippol02@ucy.ac.cy
+📫 Reach me at: iippol02@ucy.ac.cy
 
 ---
 ## 🛠️ Skills
