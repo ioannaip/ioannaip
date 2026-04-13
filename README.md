@@ -22,7 +22,7 @@ Java · C · Python · Data Structures · Algorithms · Object-Oriented Programm
 
 🔒 **Board Game** — Java · Tic-Tac-Toe variant with Human vs Human, Human vs Computer and Computer vs Computer modes, including a graphical interface
 
-🔒 **Angel vs Demon Game** — Java · Strategic board game where Angel tries to escape while Demons block it, with Human and AI players using OOP and inheritance *(group project)*
+🔒 **Angel vs Demon Game** — Java · Strategic board game where Angel tries to escape while Demons block it, with Human and AI players using OOP and inheritance
 
 🔒 **Civilization Game Simulation** — Java · Strategy game simulation with multiple unit types, tile-based map, city building and combat system using OOP and inheritance
 
