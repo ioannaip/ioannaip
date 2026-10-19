@@ -1,6 +1,6 @@
 # Hi, I'm Ioanna 👋
 
-🎓 2nd-year Computer Science Student at University of Cyprus | Nicosia, Cyprus
+🎓 3d-year Computer Science Student at University of Cyprus | Nicosia, Cyprus
 
 🌱 Currently learning Python | Interested in exploring where technology meets creativity
 
@@ -8,8 +8,15 @@
 
 ---
 ## 🛠️ Skills
-Java · C · Python · Data Structures · Algorithms · Object-Oriented Programming · Problem Solving
----
+Programming Languages: Java · C · Python · TypeScript · JavaScript
+
+Computer Science: Data Structures · Algorithms · Object-Oriented Programming · Problem Solving
+
+Web Development: Next.js · Tailwind CSS · Supabase
+
+Embedded Systems & VR: ESP32-S3 · FreeRTOS · Bluetooth Low Energy (BLE) · Unity · Virtual Reality (VR)
+
+Tools: Git · GitHub · Linux
 ## 📂 Projects
 
 🔒 **Balanced Ternary Calculator** — Java · REPL-based calculator supporting arithmetic in balanced ternary number system
@@ -27,3 +34,5 @@ Java · C · Python · Data Structures · Algorithms · Object-Oriented Programm
 🔒 **Civilization Game Simulation** — Java · Strategy game simulation with multiple unit types, tile-based map, city building and combat system using OOP and inheritance
 
 🔒 **Graph Colouring Using MaxSat** — Python · Solving graph colouring problems using MaxSat
+
+🔒 **Crochettt** — Next.js · TypeScript · Tailwind CSS · Supabase · Startup project in development for a crochet clothing design and marketplace platform, with plans for pattern sharing, tutorials and community interaction
