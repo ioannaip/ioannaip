@@ -8,15 +8,18 @@
 
 ---
 ## 🛠️ Skills
-Programming Languages: Java · C · Python · TypeScript · JavaScript
+**Programming Languages:** Java · C · Python · TypeScript · JavaScript
 
-Computer Science: Data Structures · Algorithms · Object-Oriented Programming · Problem Solving
+**Computer Science:** Data Structures · Algorithms · Object-Oriented Programming · Problem Solving
 
-Web Development: Next.js · Tailwind CSS · Supabase
+**Web Development:** Next.js · Tailwind CSS · Supabase
 
-Embedded Systems & VR: ESP32-S3 · FreeRTOS · Bluetooth Low Energy (BLE) · Unity · Virtual Reality (VR)
+**Embedded Systems & VR:** ESP32-S3 · FreeRTOS · Bluetooth Low Energy (BLE) · Unity · Virtual Reality (VR)
 
-Tools: Git · GitHub · Linux
+**Tools:** Git · GitHub · Linux
+
+---
+
 ## 📂 Projects
 
 🔒 **Balanced Ternary Calculator** — Java · REPL-based calculator supporting arithmetic in balanced ternary number system
