@@ -39,3 +39,5 @@
 🔒 **Graph Colouring Using MaxSat** — Python · Solving graph colouring problems using MaxSat
 
 🔒 **Crochettt** — Next.js · TypeScript · Tailwind CSS · Supabase · Startup project in development for a crochet clothing design and marketplace platform, with plans for pattern sharing, tutorials and community interaction
+
+🔒 **Quantum Teleportation** — Python · Qiskit · Report, slides and Qiskit simulation of the quantum teleportation protocol, including fidelity analysis with noisy entanglement *(group project)*
